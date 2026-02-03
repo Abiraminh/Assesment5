@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+sqlalchemy
+sentence-transformers
+faiss-cpu
+groq
+pypdf
+numpy
